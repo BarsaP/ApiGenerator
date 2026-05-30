@@ -1,0 +1,36 @@
+{
+	"resource" : "vehicle",
+	"fields" : {
+		    "id" : "String",
+		"basicInfo" : {
+			"chassisNumber" : "String, *",
+			"engineNumber" : "String",
+			"VIN" : "String, *",
+			"numberOfAxles" : "Number",
+			"vehicleNumber" : "String",
+			"type" : "String",
+			"make" : "String",
+			"model" : "String",
+			"yearOfManufacturing" : "LocalDate",
+			"length" : "Number",
+			"height" : "Number",
+			"width" : "Number",
+			"maxLoadKg" : "Number",
+			"cargoVolume" : "Number",
+			"odometerReading" : "Number",
+			"palletCapacity" : "Number"
+		},
+		"documentUpload" : {
+			"rcNumber" : "String",
+			"registrationState" : "String",
+			"insurancePolicy" : "String",
+			"insuranceProvider" : "String",
+			"insuranceExpiry" : "LocalDate",
+			"permitType" : "String",
+			"permitValidity" : "LocalDate"
+		},
+		"fuelDetails" : {
+			"fuelType" : "String"
+		}
+	}
+}

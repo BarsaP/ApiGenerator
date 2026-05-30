@@ -1,0 +1,49 @@
+{
+	"resource" : "drivers",
+	"fields" : {
+	    "id" : "String",
+		"personalDetails" : {
+			"dateOfBirth" : "LocalDate",
+			"gender" : "String",
+			"name" : "String, *"
+		},
+		"contactDetails" : {
+			"mobileNumber" : "String, *",
+			"email" : "String"
+		},
+		"licenseDetails" : {
+			"licenseNumber" : "String",
+			"licenseExpiryDate" : "LocalDate",
+			"licenseType" : "String",
+			"issuingAuthority" : "String"
+		},
+		"employmentDetails" : {
+			"employeeId" : "String",
+			"joiningDate" : "LocalDate",
+			"salary" : "int",
+			"shiftStartTime" : "LocalDateTime",
+			"shiftEndTime" : "LocalDateTime"
+		},
+		"emergencyContact" : {
+			"name" : "String",
+			"relation" : "String",
+			"phoneNumber" : "String"
+		},
+		"documentsUpload" : {
+			"license" : "String",
+			"aadhar" : "String",
+			"pan" : "String",
+			"policeVerification" : "String"
+		},
+		"address" : {
+			"addressLine1" : "String",
+			"addressLine2" : "String",
+			"city" : "String",
+			"state" : "String",
+			"country" : "String",
+			"pincode" : "String"
+		},
+		"vehicle" : "String",
+		"organization" : "String"
+	}
+}
